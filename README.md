@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning **Fullstack Dev, AI Enginner, Game Develover**
 
-- 👨‍💻 All of my projects are available at [ryuu.network.space](ryuu.network.space)
+- 👨‍💻 All of my projects are available at [ryuu.network.space](ginar-portofolio.vercel.app)
 
 - 📫 How to reach me **radengg244@gmail.com**
 
